@@ -1,0 +1,19 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/TestEnvironment.umap",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Inputs/Input_Movement.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Inputs/Input_Look.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Inputs/Input_Interact.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Inputs/Mapping_Player.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Player/BP_GameMode.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Interfaces/Interface_Interact.uasset",
+				"C:/Users/skyca/OneDrive/Desktop/School/GAM-303 Game Env/GameEnv/Content/Player/BP_PlayerChar.uasset"
+			]
+		}
+	]
+}
